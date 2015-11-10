@@ -6,4 +6,4 @@
 
 4. [Selector de Clase](https://github.com/Raulyjo/HTML-y-CSS/wiki/Selector-de-clase)
 
-5.[Selector de identidad](https://github.com/Raulyjo/HTML-y-CSS/wiki/Selector-de-identidad)
+5. [Selector de identidad](https://github.com/Raulyjo/HTML-y-CSS/wiki/Selector-de-identidad)
