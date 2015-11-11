@@ -1,4 +1,4 @@
-**b ** Define texto en negrita ````html <b>HOLA</b>```
+**b ** Define texto en negrita <b>HOLA</b>
 
 **cite** 
 
@@ -6,11 +6,11 @@
 
 **del** Define un texto que ha sido definido de un Mdocument 
 
-**dfn**
+**dfn** Define un término de una definición. 
 
-**em**
+**em** Define énfasis en un texto. 
 
-**i**
+**i** Define una parte del texto de modo alternativo. 
 
 **ins**
 
