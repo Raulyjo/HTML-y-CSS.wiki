@@ -7,7 +7,7 @@
 **code** Define un trozo de código de programación   
 <code>codigo</code>
 
-**del** Define un texto que ha sido definido de un Mdocument  
+**del** Define un texto que ha sido eliminado de un documento  
 My favorite color is <del>blue</del> 
 
 **dfn** Define un término de una definición.  
