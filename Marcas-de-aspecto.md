@@ -1,23 +1,23 @@
-**b** Define texto en negrita  
+**<b>** Define texto en negrita  
 <b>HOLA</b>
 
-**cite** 
+**<cite>** 
 
-**code** Define un trozo de código de programación 
+**<code>** Define un trozo de código de programación <code>
 
-**del** Define un texto que ha sido definido de un Mdocument 
+**<del>** Define un texto que ha sido definido de un Mdocument 
 
-**dfn** Define un término de una definición. 
+**<dfn>** Define un término de una definición. 
 
-**em** Define énfasis en un texto. 
+**<em>** Define énfasis en un texto. 
 
-**i** Define una parte del texto de modo alternativo. 
+**<i>** Define una parte del texto de modo alternativo. 
 
-**ins**
+**<ins>**
 
-**kbd**
+**<kbd>**
 
-**mark**
+**<mark>**
 
 **q**
 
