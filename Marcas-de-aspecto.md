@@ -4,13 +4,17 @@
 **cite** Define el título de un trabajo  
 <cite> Trabajo </cite> 
 
-**code** Define un trozo de código de programación <code>codigo</code>
+**code** Define un trozo de código de programación   
+<code>codigo</code>
 
-**del** Define un texto que ha sido definido de un Mdocument 
+**del** Define un texto que ha sido definido de un Mdocument  
+My favorite color is <del>blue</del> 
 
-**dfn** Define un término de una definición. 
+**dfn** Define un término de una definición.  
+<dfn>HTML</dfn> is the standard markup language for creating web pages. 
 
-**em** Define énfasis en un texto. 
+**em** Define énfasis en un texto.    
+<em>texto enfatizado</em> 
 
 **i** Define una parte del texto de modo alternativo. 
 
