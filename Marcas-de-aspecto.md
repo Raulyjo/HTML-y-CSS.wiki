@@ -1,7 +1,7 @@
 **b** Define texto en negrita  
 <b>HOLA</b>
 
-**cite** 
+**cite** Define el título de un trabajo <cite> Trabajo </cite> 
 
 **code** Define un trozo de código de programación <code>
 
