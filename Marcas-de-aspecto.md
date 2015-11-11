@@ -47,7 +47,7 @@ This text contains <sub>subscript</sub> text.
 This text contains <sup>superscript</sup> text.
 
 **time** Define una fecha/hora  
-We open at <time>10:00</time> every morning.
+We open at <time>10</time> every morning.
 
 **var** Define una variable  
 <var>Variable</var>
