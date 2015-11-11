@@ -38,7 +38,7 @@ We hope they succeed.
 
 **small** Define texto pequeño.  
 <p>W3Schools.com - the world's largest web development site.</p>
-<p><small>Copyright 1999-2050 by Refsnes Data</small></p>
+<small>Copyright 1999-2050 by Refsnes Data</small>
 
 **sub** 
 
