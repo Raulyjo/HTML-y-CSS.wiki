@@ -40,10 +40,14 @@ We hope they succeed.
 <p>W3Schools.com - the world's largest web development site.</p>
 <small>Copyright 1999-2050 by Refsnes Data</small>
 
-**sub** 
+**sub** Define un texto que es subíndice   
+This text contains <sub>subscript</sub> text.
 
-**sup**
+**sup** Define un texto que es superíndice   
+This text contains <sup>superscript</sup> text.
 
-**time**
+**time** Define una fecha/hora  
+We open at <time>10:00</time> every morning.
 
-**var**
+**var** Define una variable  
+<var>Variable</var>
