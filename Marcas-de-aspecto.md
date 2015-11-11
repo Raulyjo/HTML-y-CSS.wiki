@@ -4,7 +4,7 @@
 **cite** Define el título de un trabajo  
 <cite> Trabajo </cite> 
 
-**code** Define un trozo de código de programación <code>
+**code** Define un trozo de código de programación <code>codigo</code>
 
 **del** Define un texto que ha sido definido de un Mdocument 
 
