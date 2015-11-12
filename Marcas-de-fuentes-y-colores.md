@@ -9,7 +9,7 @@
 -Courier New<br>
 -Comic Sans MS<br>  
 
-**Sans-serif **  
+**Sans-serif**  
 -Arial (Sans Serif>)<br
 
 **Colores HTML**
