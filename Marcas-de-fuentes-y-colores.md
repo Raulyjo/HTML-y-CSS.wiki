@@ -2,7 +2,7 @@
 
 -Georgia <br>
 -Times new roman<br>
--Arial<br>
+-Arial (Sans Serif)<br>
 -Impact<br>
 -Tahoma<br>
 -Verdana<br>
