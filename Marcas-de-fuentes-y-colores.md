@@ -1,4 +1,4 @@
-Fuentes estándar en paginas web
+**Fuentes estándar en paginas web**
 
 -Georgia <br>
 -Times new roman<br>
@@ -9,6 +9,6 @@ Fuentes estándar en paginas web
 -Courier New<br>
 -Comic Sans MS<br>
 
-Colores HTML
+**Colores HTML**
 
 ![](http://ayudacodigoshtml.com/wp-content/uploads/2013/01/Screen-shot-2011-04-07-at-16_19_32.png)
