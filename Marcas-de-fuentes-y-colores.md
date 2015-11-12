@@ -10,6 +10,9 @@
 -Tahoma<br>
 -Verdana<br>
 -Courier New<br>
+
+
+**Cursive**  
 -Comic Sans MS<br>  
 
 **Colores HTML**
