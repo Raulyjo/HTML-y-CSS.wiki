@@ -1,13 +1,16 @@
 **Fuentes estándar en paginas web**
 
+**Serif<br>**
 -Georgia <br>
 -Times new roman<br>
--Arial (Sans Serif)<br>
 -Impact<br>
 -Tahoma<br>
 -Verdana<br>
 -Courier New<br>
--Comic Sans MS<br>
+-Comic Sans MS<br>  
+
+**Sans-serif ** 
+-Arial (Sans Serif>)<br
 
 **Colores HTML**
 
