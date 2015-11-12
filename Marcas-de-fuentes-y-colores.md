@@ -1,13 +1,13 @@
 Fuentes estándar en paginas web
 
--Georgia
--Times new roman
--Arial
--Impact
--Tahoma
--Verdana
--Courier New
--Comic Sans MS
+-Georgia <br>
+-Times new roman<br>
+-Arial<br>
+-Impact<br>
+-Tahoma<br>
+-Verdana<br>
+-Courier New<br>
+-Comic Sans MS<br>
 
 Colores HTML
 
