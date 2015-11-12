@@ -3,14 +3,14 @@
 **Serif<br>**
 -Georgia <br>
 -Times new roman<br>
+
+**Sans-serif**  
+-Arial  
 -Impact<br>
 -Tahoma<br>
 -Verdana<br>
 -Courier New<br>
 -Comic Sans MS<br>  
-
-**Sans-serif**  
--Arial (Sans Serif>)<br
 
 **Colores HTML**
 
