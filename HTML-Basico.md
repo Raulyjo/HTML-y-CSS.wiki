@@ -1,6 +1,6 @@
 #Inicio
-* [títulos](https://github.com/Raulyjo/ifcd0110/wiki/HTML-b%C3%A1sico#t%C3%ADtulos)
-* [párrafos](https://github.com/Raulyjo/ifcd0110/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
+* [títulos](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico#t%C3%ADtulos)
+* [párrafos](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico#p%C3%A1rrafos)  
 
 #Títulos
 
@@ -15,7 +15,7 @@
 </body>
 </html>
 ```
-[volver](https://github.com/Raulyjo/ifcd0110/wiki/HTML-b%C3%A1sico#inicio)  
+[volver](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico#inicio)  
 
 
 #Párrafos
@@ -36,4 +36,4 @@ How exciting
 </body>
 </html>
 ```
-[volver](https://github.com/Raulyjo/ifcd0110/wiki/HTML-b%C3%A1sico#inicio)  
+[volver](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico#inicio)  
