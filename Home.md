@@ -10,4 +10,4 @@
 
 6. [Selectores descendentes](https://github.com/Raulyjo/HTML-y-CSS/wiki/Selectores-descendentes)
 
-7.[HTML Basico](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico)
+7. [HTML Basico](https://github.com/Raulyjo/HTML-y-CSS/wiki/HTML-Basico)
